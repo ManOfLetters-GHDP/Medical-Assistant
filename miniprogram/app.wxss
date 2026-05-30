@@ -1,0 +1,16 @@
+@import 'style/weui.wxss';
+
+.text-h1 {
+  color: #66CCFF;
+  text-align: center;
+}
+
+.text-h2 {
+  color: greenyellow;
+  text-align: center;
+}
+
+.top-text {
+  color: #66CCFF;
+  font-size: 25px;
+}

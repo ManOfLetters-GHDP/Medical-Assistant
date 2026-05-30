@@ -1,0 +1,19 @@
+<image class="top-img" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/cloudbase/1595662313818-607.jpg" mode="widthFix"></image>
+
+<view class="top-text-view" style="text-align:center">
+	<text class="top-text">感谢使用！欢迎您提出建议！</text>
+</view>
+<view class="top-text-view" style="text-align:center">
+	<text class="top-text">作者：宋洪轩</text>
+</view>
+<view class="top-text-view" style="text-align:center">
+	<text class="top-text">微信号：wxid_d7wys86qk0xb22</text>
+</view>
+
+<view class="weui-cells__title">给出您宝贵的建议！</view>
+<view class="section">
+  <form bindsubmit="bindFormSubmit">
+    <textarea placeholder="请输入您的宝贵建议！完成后点击提交" name="textarea"/>
+    <button form-type="submit"> 提交 </button>
+  </form>
+</view>

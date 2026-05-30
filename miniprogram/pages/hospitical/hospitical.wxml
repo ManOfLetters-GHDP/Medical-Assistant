@@ -1,0 +1,121 @@
+<view class="home-top">
+	<view class="home-swiper">
+		<swiper indicator-dots="{{indicatorDots}}" autoplay="{{autoplay}}" interval="{{interval}}" duration="{{duration}}" indicator-color="{{indicatorColor}}" indicator-active-color="{{activecolor}}">
+			<block wx:for="{{imgUrls}}" wx:key="*this">
+				<swiper-item>
+					<image src="{{item}}" style="width:100%;height:200px" class="slide-image" mode="scaleToFill" />
+				</swiper-item>
+			</block>
+		</swiper>
+	</view>
+</view>
+
+<view class="top-text-view" style="text-align:center">
+	<text class="top-text">安心就医——各地区三甲医院指南</text>
+</view>
+
+<view class="weui-panel weui-panel_access">
+	<view class="weui-panel__hd">西南地区（点击医院名查看详细内容）</view>
+	<view class="weui-panel__bd">
+		<navigator url="./scdxhxyy/scdxhxyy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/7b9db52f233127ec505057964a85d21a.jpg" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">四川大学华西医院</h4>
+					<view class="weui-media-box__desc">四川大学华西医院是中国西部疑难危急重症诊疗的国家级中心。</view>
+				</view>
+			</a>
+		</navigator>
+		<navigator url="./scsrmyy/scsrmyy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/0d945659009118b3136681c0c1d32317.png" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">四川省医学科学院·四川省人民医院</h4>
+					<view class="weui-media-box__desc">四川省医学科学院·四川省人民医院是一所三级甲等综合性医院。</view>
+				</view>
+			</a>
+		</navigator>
+	</view>
+</view>
+
+<view class="weui-panel weui-panel_access">
+	<view class="weui-panel__hd">华北地区（点击医院名查看详细内容）</view>
+	<view class="weui-panel__bd">
+		<navigator url="./bjxhyy/bjxhyy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/85d8a72fd680d5cf40e70778dd1cad35.jpg" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">北京协和医院</h4>
+					<view class="weui-media-box__desc">北京协和医院是一所位于北京市东城区，集医疗、科研、教学为一体的大型综合医院。</view>
+				</view>
+			</a>
+		</navigator>
+		<navigator url="./bjdtyy/bjdtyy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/86c17e5eab07207a02f3bbf1ef381ebb.jpeg" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">首都医科大学附属北京地坛医院</h4>
+					<view class="weui-media-box__desc">首都医科大学附属北京地坛医院始建于1946年，是一所集医疗、教学、科研、预防为一体的三级医院。</view>
+				</view>
+			</a>
+		</navigator>
+		<navigator url="./301yy/301yy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/063dd6d193415168fd7ca0b1d36436d7.png" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">中国人民解放军总医院</h4>
+					<view class="weui-media-box__desc">中国人民解放军总医院创建于1953年，是集医疗、保健、教学、科研于一体的大型现代化综合性医院。</view>
+				</view>
+			</a>
+		</navigator>
+	</view>
+</view>
+
+<view class="weui-panel weui-panel_access">
+	<view class="weui-panel__hd">华中地区（点击医院名查看详细内容）</view>
+	<view class="weui-panel__bd">
+		<navigator url="./tjyy/tjyy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/85264d84343a206f5240ae8c6b3f16e7.jpg" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">华中科技大学同济医学院附属同济医院</h4>
+					<view class="weui-media-box__desc">华中科技大学同济医学院附属同济医院始建于1900年，是一所集医疗、教学、科研为一体的三级医院。</view>
+				</view>
+			</a>
+		</navigator>
+		<navigator url="./xyyy/xyyy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/f3b8c3cdad2a760d195c4252f5beb76e.jpg" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">中南大学湘雅医院</h4>
+					<view class="weui-media-box__desc">中南大学湘雅医院创建于1906年，是国家卫生健康委员会直管的三级甲等综合医院。</view>
+				</view>
+			</a>
+		</navigator>
+		<navigator url="./whdxrmyy/whdxrmyy">
+			<a class="weui-media-box weui-media-box_appmsg">
+				<view class="weui-media-box__hd">
+					<image class="weui-media-box__thumb" src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/45fc5c3b363dc7494201f61d49040b88.jpeg" alt></image>
+				</view>
+				<view class="weui-media-box__bd">
+					<h4 class="weui-media-box__title">武汉大学人民医院</h4>
+					<view class="weui-media-box__desc">武汉大学人民医院始建于1923年，是一所集医疗、康复、教学、科研于一体三级甲等综合性医院。</view>
+				</view>
+			</a>
+		</navigator>
+	</view>
+</view>

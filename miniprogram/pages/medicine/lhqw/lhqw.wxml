@@ -1,0 +1,36 @@
+<image src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/medicine/f0b2e34fd6dccf9a4ac41ae4966db622.jpg" mode="widthFix"></image>
+
+<view class="page" data-weui-theme="{{theme}}">
+	<view class="page__bd">
+		<view class="weui-article">
+			<view class="weui-article__h1" class="text-h1">{{name}}</view>
+			<view class="weui-article__section">
+				<view class="weui-article__h2" class="text-h2">{{kind}}</view>
+				<view class="weui-article__section">
+					<view class="weui-article__h3">适应症</view>
+					<view class="weui-article__p">
+						{{indication}}
+					</view>
+				</view>
+				<view class="weui-article__section">
+					<view class="weui-article__h3">用法用量</view>
+					<view class="weui-article__p">
+						{{Usage}}
+					</view>
+				</view>
+				<view class="weui-article__section">
+					<view class="weui-article__h3">不良反应</view>
+					<view class="weui-article__p">
+						{{Adverse_Reactions}}
+					</view>
+				</view>
+				<view class="weui-article__section">
+					<view class="weui-article__h3">注意事项</view>
+					<view class="weui-article__p">
+						{{matters}}
+					</view>
+				</view>
+			</view>
+		</view>
+	</view>
+</view>

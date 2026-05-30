@@ -1,0 +1,30 @@
+<image src="cloud://menofletters-51imr.6d65-menofletters-51imr-1302633453/hospitical/45fc5c3b363dc7494201f61d49040b88.jpeg" mode="widthFix"></image>
+
+<view class="page" data-weui-theme="{{theme}}">
+	<view class="page__bd">
+		<view class="weui-article">
+			<view class="weui-article__h1" class="text-h1">{{name}}</view>
+			<view class="weui-article__section">
+				<view class="weui-article__h2" class="text-h2">{{kind}}</view>
+				<view class="weui-article__section">
+					<view class="weui-article__h3">地址</view>
+					<view class="weui-article__p">
+						{{address}}
+					</view>
+				</view>
+				<view class="weui-article__section">
+					<view class="weui-article__h3">医疗设施</view>
+					<view class="weui-article__p">
+						{{ranking}}
+					</view>
+				</view>
+				<view class="weui-article__section">
+					<view class="weui-article__h3">就医指南</view>
+					<view class="weui-article__p">
+						{{notice}}
+					</view>
+				</view>
+			</view>
+		</view>
+	</view>
+</view>
